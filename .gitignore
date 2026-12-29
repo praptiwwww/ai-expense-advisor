@@ -1,0 +1,22 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite database (user credentials)
+users.db
+*.db
+*.sqlite3
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# OS metadata
+.DS_Store
+Thumbs.db

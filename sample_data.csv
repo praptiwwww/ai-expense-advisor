@@ -1,0 +1,101 @@
+Date,Description,Amount,Category
+2026-01-03,Donation #5930,46.55,Others
+2026-01-04,Phone Bill #5119,194.79,Bills
+2026-01-06,Subway #3900,441.3,Travel
+2026-01-08,Gift Shop #4150,73.41,Others
+2026-01-08,Donation #3426,48.68,Others
+2026-01-09,Zara #9004,82.83,Shopping
+2026-01-09,Apple Store #7735,145.44,Shopping
+2026-01-10,Movie Theater #6313,85.86,Others
+2026-01-11,Train Ticket #6378,142.91,Travel
+2026-01-11,Gift Shop #3170,93.99,Others
+2026-01-12,Gas Station #5915,231.33,Travel
+2026-01-12,Water Bill #5563,103.27,Bills
+2026-01-14,McDonalds #7912,7.38,Food
+2026-01-14,Target #3266,157.76,Shopping
+2026-01-16,Delta Airlines #3608,394.75,Travel
+2026-01-16,UberEats #7596,59.62,Food
+2026-01-17,Hardware Store #8007,60.48,Others
+2026-01-18,Zara #6143,202.38,Shopping
+2026-01-20,UberEats #5506,23.37,Food
+2026-01-20,Nike #2697,282.29,Shopping
+2026-01-20,Lyft #4116,270.46,Travel
+2026-01-22,H&M #9317,186.6,Shopping
+2026-01-22,Amazon.com #2753,225.3,Shopping
+2026-01-23,Gift Shop #1106,78.29,Others
+2026-01-23,Whole Foods #9751,59.68,Food
+2026-01-24,Lyft #8787,473.69,Travel
+2026-01-24,Bus Fare #8752,397.9,Travel
+2026-01-24,Water Bill #7570,182.44,Bills
+2026-01-25,Gym Membership #7211,141.92,Bills
+2026-01-26,Uber #9320,44.66,Travel
+2026-01-27,Gym Membership #5844,119.79,Bills
+2026-01-29,Walmart #1653,270.69,Shopping
+2026-01-29,Walmart #4450,218.11,Shopping
+2026-01-30,KFC #2638,10.49,Food
+2026-01-30,Starbucks #5562,55.17,Food
+2026-01-31,Amazon.com #4848,205.11,Shopping
+2026-02-01,Subway #5741,492.68,Travel
+2026-02-02,Phone Bill #3532,186.64,Bills
+2026-02-03,Apple Store #9479,140.93,Shopping
+2026-02-05,Donation #9565,38.47,Others
+2026-02-05,Train Ticket #1053,477.14,Travel
+2026-02-05,Amazon.com #2889,264.34,Shopping
+2026-02-06,Delta Airlines #6820,108.71,Travel
+2026-02-09,Apple Store #8973,54.89,Shopping
+2026-02-12,Uber #9883,35.17,Travel
+2026-02-13,Zara #6067,203.4,Shopping
+2026-02-14,Sushi Restaurant #5533,8.31,Food
+2026-02-14,Starbucks #2104,72.91,Food
+2026-02-15,Internet Provider #5552,47.99,Bills
+2026-02-16,McDonalds #7224,12.25,Food
+2026-02-18,Sushi Restaurant #5554,39.01,Food
+2026-02-18,Local Grocery #9005,6.46,Food
+2026-02-19,Whole Foods #9938,7.7,Food
+2026-02-22,Gas Station #6147,123.15,Travel
+2026-02-23,Gift Shop #8019,90.8,Others
+2026-02-23,Subway #1525,403.5,Travel
+2026-02-24,Gas Station #6442,392.28,Travel
+2026-02-25,Bus Fare #1651,311.59,Travel
+2026-02-27,Water Bill #2545,37.45,Bills
+2026-02-27,Dominos #6573,13.37,Food
+2026-02-28,Gas Station #5291,84.98,Travel
+2026-02-28,Hardware Store #6279,51.85,Others
+2026-03-01,Gas Station #9928,212.66,Travel
+2026-03-02,Electricity Bill #7396,67.74,Bills
+2026-03-02,Electricity Bill #8711,60.04,Bills
+2026-03-04,Lyft #1400,27.88,Travel
+2026-03-04,Movie Theater #8744,31.87,Others
+2026-03-06,McDonalds #4872,17.47,Food
+2026-03-09,Internet Provider #6139,98.55,Bills
+2026-03-11,H&M #3646,166.42,Shopping
+2026-03-11,UberEats #8811,42.71,Food
+2026-03-12,Walmart #9346,125.91,Shopping
+2026-03-12,McDonalds #8962,66.2,Food
+2026-03-12,Electricity Bill #9518,186.6,Bills
+2026-03-12,Gift Shop #1711,75.68,Others
+2026-03-13,Delta Airlines #5669,83.08,Travel
+2026-03-13,Zara #7932,289.67,Shopping
+2026-03-13,Phone Bill #2604,29.11,Bills
+2026-03-14,Uber #6539,15.41,Travel
+2026-03-14,Zara #9666,12.27,Shopping
+2026-03-15,Gas Station #2684,180.07,Travel
+2026-03-15,Lyft #9279,303.0,Travel
+2026-03-15,Water Bill #5339,45.13,Bills
+2026-03-16,Amazon.com #4456,274.81,Shopping
+2026-03-16,Target #1949,79.85,Shopping
+2026-03-16,McDonalds #4853,35.28,Food
+2026-03-18,Walmart #4443,134.67,Shopping
+2026-03-20,Bus Fare #5349,23.94,Travel
+2026-03-20,Phone Bill #2040,89.26,Bills
+2026-03-23,Dominos #9445,54.79,Food
+2026-03-24,Movie Theater #9317,92.14,Others
+2026-03-24,Sushi Restaurant #2291,46.4,Food
+2026-03-25,Netflix Subscription #5422,198.11,Bills
+2026-03-26,Target #9179,124.73,Shopping
+2026-03-28,Walmart #4728,74.65,Shopping
+2026-03-29,Delta Airlines #8066,39.64,Travel
+2026-03-29,Gas Station #6107,202.5,Travel
+2026-03-31,McDonalds #3504,52.06,Food
+2026-04-03,Sushi Restaurant #4114,24.1,Food
+2026-04-03,Bus Fare #4608,8.56,Travel
